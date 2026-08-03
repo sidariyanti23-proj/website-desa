@@ -23,7 +23,7 @@ if (isset($_POST['login'])) {
     echo "
     <script>
         alert('Login berhasil!');
-        window.location.href='index.php';
+        window.location.href='admin.php';
     </script>";
     exit;
 }
@@ -260,7 +260,7 @@ if (isset($_SESSION['logout_success'])) {
     <div class="left-side">
         
         <img src="images\logo.png" alt="Logo DISKOMINFOTIK">
-        <h1>WebsiteDesa</h1>
+        <a href="index.php" style="text-decoration: none;"><h1 style="color: #1565c0;">🡨 Dashboard</h1></a>
         
     </div>
 
