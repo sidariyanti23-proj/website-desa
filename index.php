@@ -511,9 +511,6 @@ $page = isset($_GET['page']) ? $_GET['page'] : 'data_desa';
             </li>
             
         </ul>
-        <button class="navbar-search-btn" type="button" aria-label="Cari">
-            <i class="fa-solid fa-magnifying-glass"></i>
-        </button>
         <a href="login.php" class="navbar-cta-btn text-decoration-none">
             Login
         </a>
